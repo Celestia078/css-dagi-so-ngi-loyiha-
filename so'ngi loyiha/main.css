@@ -1,0 +1,95 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: ser ;
+}
+
+body{
+    background: #eeeded;
+}
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    
+}
+
+header {
+     box-shadow: 5px 5px 23px 6px rgba(34, 60, 80, 0.2);
+    position: sticky;
+    top: 0px;
+    background-color: white; 
+}
+ 
+nav {
+    padding: 15px ;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+ul {
+    display: flex;
+    gap: 20px;
+    font-weight: 500;
+    list-style: none;
+}
+
+.apps {
+    display: flex;
+    gap: 15px;
+}
+
+.btn button {
+    padding: 13px 20px;
+    border: none;
+    border-radius: 30px;
+    background-color: coral;
+    font-weight: 600;
+    color: white;
+} 
+
+.box {
+    margin: 20px;
+    width: 600px;
+    background-color: #fff;
+    display: flex;
+    gap: 25px;
+    box-shadow: 2px 2px 23px 6px rgba(34, 60, 80, 0.2);
+
+}
+.text-side {
+    padding-top: 20px;
+}
+
+.data-p {
+    color: orange;
+    font-weight: 500;
+    padding-top: 20px;
+}
+
+.text-side h1 {
+    font-size: 30px;
+    padding-top: 20px;
+    
+    margin-right: 20px;
+
+}
+
+.lorem-p {
+    padding-top: 20px;
+    font-weight: 500px;
+    color: gray;
+    
+}
+.btn-box{
+    padding: 13px 20px;
+    margin-top: 20px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+}
+
